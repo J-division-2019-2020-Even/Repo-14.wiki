@@ -13,6 +13,9 @@ sl.no|parts used|mechanism|links|
 5|speker|to play the music|[https://www.youtube.com/watch?v=MWwqIDTJSPY](https://www.youtube.com/watch?v=MWwqIDTJSPY)|
 6|light|for the attractive|[https://www.youtube.com/watch?v=e1FVSpkw6q4](https://www.youtube.com/watch?v=e1FVSpkw6q4)|
 
-# related images
+# related images and vidoes 
 ![https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg](https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg)
+
+![https://youtu.be/e1FVSpkw6q4](https://youtu.be/e1FVSpkw6q4)
+
 
