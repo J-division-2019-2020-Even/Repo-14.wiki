@@ -13,3 +13,43 @@ s.no|question|answer|ofc|
 8|What are the extra features you want in your machine?|It should have music|f|
 9|Should it be portable or fixed?|It should be portable|o|
 10|Who all do you want to use this machine?|All|o|
+
+## 1.2 Basic survey and requirements
+Sl.no|Observation from surveys|Requirements|
+|----|----------------------------|-------------------------------|
+1|Weight of machine|It should be easy to carry and transportable|
+2|Cost|Machine should be built with minimum budget|
+3|Materials to be used|Materials used to build must be light weight|
+4|Duration|It should run for a minimum of 4 hours|
+
+1.3 Identifying  Client Objectives
+
+Step 1:Prepare a list of design objective
+
+Sl.No|Objectives|
+------|-------|
+1|It should be automatic|
+2|It should be portable|
+3|It must be a game which can be played by all the age groups|
+
+1.4 Identify constraints
+
+Step 1:Prepare a list of design
+
+Sl.No|Constraints|
+------|-------|
+1|the machine should be made within 3 months|
+2|the budget should not exceed 3000|
+3|the dimensions of the machine should exactly be 1m * 1m * 0.03m|
+4| the machine should not weigh more than 1.5 kg|
+
+
+1.5 Establish functions
+
+Step 1:Prepare the list of design functions
+
+Sl.No|Functions|
+--------|-------|
+1|LED Display|
+2|Music|
+3|Inserting a coin|
