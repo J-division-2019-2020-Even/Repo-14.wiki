@@ -8,3 +8,5 @@ sl.no|parts used|mechanism|links|
 ------|------------------|-------------|---------------------------------------------|
 1|DC motor|to rotate the wheel|[https://www.youtube.com/watch?v=d3niI5JsaXM](https://www.youtube.com/watch?v=d3niI5JsaXM)|
 2|Arduino channel relay module|to join the dc motor|[https://www.youtube.com/watch?v=d3niI5JsaXM](https://www.youtube.com/watch?v=d3niI5JsaXM)|
+3|Arduino mega and USB cable|to write the code|https://www.youtube.com/watch?v=d3niI5JsaXM|
+4|wires|to connect|https://www.youtube.com/watch?v=d3niI5JsaXM|
