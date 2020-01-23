@@ -10,3 +10,9 @@ sl.no|parts used|mechanism|links|
 2|Arduino channel relay module|to join the dc motor|[https://www.youtube.com/watch?v=d3niI5JsaXM](https://www.youtube.com/watch?v=d3niI5JsaXM)|
 3|Arduino mega and USB cable|to write the code|https://www.youtube.com/watch?v=d3niI5JsaXM|
 4|wires|to connect|https://www.youtube.com/watch?v=d3niI5JsaXM|
+5|speker|to play the music|[https://www.youtube.com/watch?v=MWwqIDTJSPY](https://www.youtube.com/watch?v=MWwqIDTJSPY)|
+6|light|for the attractive|[https://www.youtube.com/watch?v=e1FVSpkw6q4](https://www.youtube.com/watch?v=e1FVSpkw6q4)|
+
+# related images
+![https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiM2pDi-pnnAhX26nMBHafeASIQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F155303887158279816%2F&psig=AOvVaw2UsFAPNKr6110yIrHYbwY_&ust=1579877035546477](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiM2pDi-pnnAhX26nMBHafeASIQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F155303887158279816%2F&psig=AOvVaw2UsFAPNKr6110yIrHYbwY_&ust=1579877035546477)
+
