@@ -14,5 +14,5 @@ sl.no|parts used|mechanism|links|
 6|light|for the attractive|[https://www.youtube.com/watch?v=e1FVSpkw6q4](https://www.youtube.com/watch?v=e1FVSpkw6q4)|
 
 # related images
-![https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiM2pDi-pnnAhX26nMBHafeASIQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F155303887158279816%2F&psig=AOvVaw2UsFAPNKr6110yIrHYbwY_&ust=1579877035546477](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiM2pDi-pnnAhX26nMBHafeASIQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F155303887158279816%2F&psig=AOvVaw2UsFAPNKr6110yIrHYbwY_&ust=1579877035546477)
+![https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg](https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg)
 
