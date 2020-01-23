@@ -23,3 +23,23 @@ sl.no|parts used|mechanism|links|
 ![https://hackster.imgix.net/uploads/attachments/713720/image_from_ios_FlNryUYOFv.jpg?auto=compress&w=900&h=675&fit=min&fm=jpg](https://hackster.imgix.net/uploads/attachments/713720/image_from_ios_FlNryUYOFv.jpg?auto=compress&w=900&h=675&fit=min&fm=jpg)
 
 ![https://lastminuteengineers.com/wp-content/uploads/arduino/Wiring-L293D-Motor-Driver-IC-with-DC-Motors-Arduino.png](https://lastminuteengineers.com/wp-content/uploads/arduino/Wiring-L293D-Motor-Driver-IC-with-DC-Motors-Arduino.png)
+
+# REFERENCES:
+[https://www.hackster.io/donowak/internet-controlled-led-strip-using-esp32-arduino-2ca8a9](https://www.hackster.io/donowak/internet-controlled-led-strip-using-esp32-arduino-2ca8a9)
+
+https://www.youtube.com/watch?v=e1FVSpkw6q4&t=3s
+
+[https://www.youtube.com/watch?v=MWwqIDTJSPY&t=27s](https://www.youtube.com/watch?v=MWwqIDTJSPY&t=27s)
+
+[https://www.youtube.com/watch?v=AQIayZgeqq4&t=32s](https://www.youtube.com/watch?v=AQIayZgeqq4&t=32s)
+
+[https://www.youtube.com/watch?v=d3niI5JsaXM&t=13s](https://www.youtube.com/watch?v=d3niI5JsaXM&t=13s)
+
+[https://www.youtube.com/watch?v=L2bI2A7h4sk&t=1s](https://www.youtube.com/watch?v=L2bI2A7h4sk&t=1s)
+
+[https://www.youtube.com/watch?v=WCh3fFmeFsY&t=41s](https://www.youtube.com/watch?v=WCh3fFmeFsY&t=41s)
+
+[https://www.youtube.com/watch?v=0Vmengo2Xw0&t=50s](https://www.youtube.com/watch?v=0Vmengo2Xw0&t=50s)
+
+[https://www.youtube.com/watch?v=mza4Sre9LHM&t=91s](https://www.youtube.com/watch?v=mza4Sre9LHM&t=91s)
+
