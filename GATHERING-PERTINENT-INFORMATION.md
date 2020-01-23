@@ -6,4 +6,5 @@ The game is nothing but spin the wheel which consists of a  rectangular board in
 
 sl.no|parts used|mechanism|links|
 ------|------------------|-------------|---------------------------------------------|
-1|                 |             |[https://www.youtube.com/watch?v=d3niI5JsaXM](https://www.youtube.com/watch?v=d3niI5JsaXM)   
+1|DC motor|to rotate the wheel|[https://www.youtube.com/watch?v=d3niI5JsaXM](https://www.youtube.com/watch?v=d3niI5JsaXM)|
+2|Arduino channel relay module|to join the dc motor|[https://www.youtube.com/watch?v=d3niI5JsaXM](https://www.youtube.com/watch?v=d3niI5JsaXM)|
