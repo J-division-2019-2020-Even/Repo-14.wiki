@@ -43,3 +43,5 @@ https://www.youtube.com/watch?v=e1FVSpkw6q4&t=3s
 
 [https://www.youtube.com/watch?v=mza4Sre9LHM&t=91s](https://www.youtube.com/watch?v=mza4Sre9LHM&t=91s)
 
+[https://youtu.be/mza4Sre9LHM?list=TLPQMjMwMTIwMjCm4v-ls0CvKQ](https://youtu.be/mza4Sre9LHM?list=TLPQMjMwMTIwMjCm4v-ls0CvKQ)
+
