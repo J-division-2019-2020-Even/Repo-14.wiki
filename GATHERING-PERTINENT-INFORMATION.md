@@ -1,3 +1,9 @@
 # GATHERING PERTINENT INFORMATION
 
-the game is nothing but spin the wheel which consists of a  rectangular board in which there is a circular wheel that keeps rotating with the help of a motor. the front portion of the wheel has the letters A to Z and the back portion has numbers 1 to 26 .during the rotation of the wheel, if A matches with 1 likewise when B matches with 2 and so-on then it's a win or else it's a lose. rotating motor is controlled through buttons and when there is a win or a lose it will be displayed on the "LED" screen and the speaker plays a specific sound whenever there is a win or a loss, which is continued by light bulbs. the game starts when we insert a token, for one token two chances will be given to the player and the players can test their luck.....     
+JO JEETA VOHI SIKENDAR:
+
+The game is nothing but spin the wheel which consists of a  rectangular board in which there is a circular wheel that keeps rotating with the help of a motor. the front portion of the wheel has the letters A to Z and the back portion has numbers 1 to 26 .during the rotation of the wheel, if A matches with 1 likewise when B matches with 2 and so-on then it's a win or else it's a lose. rotating motor is controlled through buttons and when there is a win or a lose it will be displayed on the "LED" screen and the speaker plays a specific sound whenever there is a win or a loss, which is continued by light bulbs. the game starts when we insert a token, for one token two chances will be given to the player and the players can test their luck.....  
+
+sl.no|parts used|mechanism|links|
+------|------------------|-------------|---------------------------------------------|
+1|                 |             |[https://www.youtube.com/watch?v=d3niI5JsaXM](https://www.youtube.com/watch?v=d3niI5JsaXM)   
