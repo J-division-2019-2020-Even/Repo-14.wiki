@@ -15,7 +15,8 @@ s.no|question|answer|ofc|
 10|Who all do you want to use this machine?|All|o|
 11|How do you want the user to access the game|by inserting the coin or the token|f|
 12|Do you want the storage of the tokens|yes|f|
-13|In what way you want to give the prize to the winners|by giving the chocolates|f|   
+13|In what way you want to give the prize to the winners|by giving the chocolates|f| 
+## OFC=Object Function Constraint    
 
 ## 1.2 Basic survey and requirements
 Sl.no|Observation from surveys|Requirements|
