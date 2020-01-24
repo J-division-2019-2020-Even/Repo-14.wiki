@@ -9,10 +9,13 @@ s.no|question|answer|ofc|
 4|What should be the size of your machine?|Dimensions:1m*1m*0.03m|c|
 5|How much should your machine weigh?|1.5kg|c|
 6|How do you want to display the winner?| Through LED settings|f|
-7|For how much time your machine should run?|For at least 3 hours|f|
-8|What are the extra features you want in your machine?|It should have music|f|
+7|For how much time your machine should run?|For at least 3 hours|c|
+8|Do you want any entertainment in the gaming machine?|yes It should have music|f|
 9|Should it be portable or fixed?|It should be portable|o|
 10|Who all do you want to use this machine?|All|o|
+11|How do you want the user to access the game|by inserting the coin or the token|f|
+12|Do you want the storage of the tokens|yes|f|
+13|In what way you want to give the prize to the winners|by giving the chocolates|f|   
 
 ## 1.2 Basic survey and requirements
 Sl.no|Observation from surveys|Requirements|
@@ -50,6 +53,8 @@ Step 1:Prepare the list of design functions
 
 Sl.No|Functions|
 --------|-------|
-1|LED Display|
-2|Music|
+1|Display|
+2|play Music|
 3|Inserting a coin|
+4|by giving the chocolates to the winners|
+5|storage of the tokens|
