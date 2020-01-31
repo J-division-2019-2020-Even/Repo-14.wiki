@@ -1,6 +1,6 @@
 ### PROBLEM DEFINITION
 Need statement - prepare a gaming machine for the mall
-## 1.1 question and answer
+## 1.1 Question and Answer
 s.no|question|answer|ofc|
 ----|------------------------------------|----------------------------------------|----------------|
 1|within how many months do you need the product|within three months|c|
@@ -54,8 +54,11 @@ Step 1:Prepare the list of design functions
 
 Sl.No|Functions|
 --------|-------|
-1|Display|
-2|play Music|
-3|Inserting a coin|
-4|by giving the chocolates to the winners|
+1|Display instructions|
+2|play Music while the wheel is rotating|
+3|Insertion of token|
+4|dispensing gifts|
 5|storage of the tokens|
+6|storage of the gifts|
+7|sensing the token|
+8|blinking of lights|
