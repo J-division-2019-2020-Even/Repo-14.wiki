@@ -15,20 +15,20 @@ sl.no|parts used|mechanism|links|
 # related images and vidoes 
 ![https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg](https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg)  [1]
 
-![https://www.deviceplus.com/wp-content/uploads/2016/01/DSC_0255.jpg](https://www.deviceplus.com/wp-content/uploads/2016/01/DSC_0255.jpg)    [2]
+![https://www.deviceplus.com/wp-content/uploads/2016/01/DSC_0255.jpg](https://www.deviceplus.com/wp-content/uploads/2016/01/DSC_0255.jpg) [2]
 
-![https://www.ladyada.net/images/arduino/poweredled.jpg](https://www.ladyada.net/images/arduino/poweredled.jpg)  [3]
+![https://www.ladyada.net/images/arduino/poweredled.jpg](https://www.ladyada.net/images/arduino/poweredled.jpg) [3]
 
-![https://hackster.imgix.net/uploads/attachments/713720/image_from_ios_FlNryUYOFv.jpg?auto=compress&w=900&h=675&fit=min&fm=jpg](https://hackster.imgix.net/uploads/attachments/713720/image_from_ios_FlNryUYOFv.jpg?auto=compress&w=900&h=675&fit=min&fm=jpg)   [4]
+![https://hackster.imgix.net/uploads/attachments/713720/image_from_ios_FlNryUYOFv.jpg?auto=compress&w=900&h=675&fit=min&fm=jpg](https://hackster.imgix.net/uploads/attachments/713720/image_from_ios_FlNryUYOFv.jpg?auto=compress&w=900&h=675&fit=min&fm=jpg) [4]
 
-![https://lastminuteengineers.com/wp-content/uploads/arduino/Wiring-L293D-Motor-Driver-IC-with-DC-Motors-Arduino.png](https://lastminuteengineers.com/wp-content/uploads/arduino/Wiring-L293D-Motor-Driver-IC-with-DC-Motors-Arduino.png)  [5]
+![https://lastminuteengineers.com/wp-content/uploads/arduino/Wiring-L293D-Motor-Driver-IC-with-DC-Motors-Arduino.png](https://lastminuteengineers.com/wp-content/uploads/arduino/Wiring-L293D-Motor-Driver-IC-with-DC-Motors-Arduino.png)[5]
 
 # REFERENCES:
-[1]
-[2]
-[3]
-[4]
-[5]
+[1](https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg)
+[2](https://www.deviceplus.com/wp-content/uploads/2016/01/DSC_0255.jpg)
+[3](https://www.ladyada.net/images/arduino/poweredled.jpg](https://www.ladyada.net/images/arduino/poweredled.jpg)
+[4](https://hackster.imgix.net/uploads/attachments/713720/image_from_ios_FlNryUYOFv.jpg?auto=compress&w=900&h=675&fit=min&fm=jpg)
+[5](https://lastminuteengineers.com/wp-content/uploads/arduino/Wiring-L293D-Motor-Driver-IC-with-DC-Motors-Arduino.png)
 [https://www.hackster.io/donowak/internet-controlled-led-strip-using-esp32-arduino-2ca8a9](https://www.hackster.io/donowak/internet-controlled-led-strip-using-esp32-arduino-2ca8a9)
 
 https://www.youtube.com/watch?v=e1FVSpkw6q4&t=3s
