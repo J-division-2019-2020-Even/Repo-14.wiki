@@ -13,7 +13,7 @@ sl.no|parts used|mechanism|links|
 6|light|for the attractive|[https://www.youtube.com/watch?v=e1FVSpkw6q4](https://www.youtube.com/watch?v=e1FVSpkw6q4)|
 
 # related images and vidoes 
-![https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg](https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg)
+![https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg](https://i.pinimg.com/736x/68/e3/db/68e3db5c8e72fecacf2254f2f8794865.jpg)  [1]
 
 ![https://www.deviceplus.com/wp-content/uploads/2016/01/DSC_0255.jpg](https://www.deviceplus.com/wp-content/uploads/2016/01/DSC_0255.jpg)
 
