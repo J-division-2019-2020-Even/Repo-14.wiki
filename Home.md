@@ -1,5 +1,5 @@
 > ##  HOME
-### JO JEETA VOHI SIKENDAR
+### SPIN THE WHEEL
 SL.NO|NAME|USN|ROLL|
 ---------|----------|---------|--------|
 1|SUSHMITA.S|01FE19BEC116|1065|
