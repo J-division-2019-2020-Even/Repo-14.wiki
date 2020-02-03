@@ -1,21 +1,21 @@
 ### PROBLEM DEFINITION
 Need statement - prepare a gaming machine for the mall
 ## 1.1 Question and Answer
-s.no|question|answer|ofc|
+Sl.no|Question|Answer|OFC|
 ----|------------------------------------|----------------------------------------|----------------|
-1|within how many months do you need the product|within three months|c|
-2|What is your budget?|Rs 3000|c|
-3|Do you want the spin to be automatic or manual?|It should be automatic.|o|
-4|What should be the size of your machine?|Dimensions:1m*1m*0.03m|c|
-5|How much should your machine weigh?|1.5kg|c|
-6|How do you want to display the winner?| Through LED settings|f|
-7|For how much time your machine should run?|For at least 3 hours|c|
-8|Do you want any entertainment in the gaming machine?|yes It should have music|f|
-9|Should it be portable or fixed?|It should be portable|o|
-10|Who all do you want to use this machine?|All|o|
-11|How do you want the user to access the game|by inserting the coin or the token|f|
-12|Do you want the storage of the tokens|yes|f|
-13|In what way you want to give the prize to the winners|by giving the chocolates|f| 
+1|Within how many months do you need the product|within three months|C|
+2|What is your budget?|Rs 3000|C|
+3|Do you want the spin to be automatic or manual?|It should be automatic.|O|
+4|What should be the size of your machine?|Dimension:1m*1m*0.03m|C|
+5|How much should your machine weigh?|1.5 kg|C|
+6|How do you want to display the winner?| Through LED settings|F|
+7|For how much time your machine should run?|For at least 3 hours|C|
+8|Do you want any entertainment in the gaming machine?|yes It should have music|F|
+9|Should it be portable or fixed?|It should be portable|O|
+10|Who all do you want to use this machine?|All|O|
+11|How do you want the user to access the game|by inserting the coin or the token|F|
+12|Do you want the storage of the tokens|yes|F|
+13|In what way you want to give the prize to the winners|by giving the chocolates|F| 
 ## O-Objective F-Function C-Constraint    
 
 ## 1.2 Basic survey and requirements
