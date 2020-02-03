@@ -34,8 +34,24 @@ The Best concept selected is Design idea  .
 DESIGN IDEA NO:|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-----|-----------|------|-------------------------------------------------|
 1|Entertainment|  | |
-| |Accessibility|   |             |
+| |Accessibility|   |   |
 | |Safety| | |
 | |Portability| | |
 | |Cost| | |
+2|Entertainment|  | |
+| |Accessibility|   |   |
+| |Safety| | |
+| |Portability| | |
+| |Cost| | |
+3|Entertainment|  | |
+| |Accessibility|   |   |
+| |Safety| | |
+| |Portability| | |
+| |Cost| | |
+4|Entertainment|  | |
+| |Accessibility|   |   |
+| |Safety| | |
+| |Portability| | |
+| |Cost| | |
+
 
