@@ -1,9 +1,9 @@
 Below are the identified and prioritized objectives:
-1.Entertainment
-2.Accessibility
-3.Safety
-4.Portability
-5.Cost 
+1.Entertainment\n
+2.Accessibility\n
+3.Safety\n
+4.Portability\n
+5.Cost \n
 ## 1.Assign weightage for the stated objectives
 
 OBJECTIVES|WEIGHTAGE|
