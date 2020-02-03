@@ -1,8 +1,8 @@
 ![https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/tree1.jpg](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/tree1.jpg)
 
 MORPHOLOGICAL CHART
-SLNO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 
+SLNO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 ---------|-----------|-------|-------|------|------|
 1|ROTATION OF THE WHEEL|MANUAL|BUTTONS|BLUETOOTH|LEVER|
 2|INDICATION|LED|BUZZER|MOBILE|LAPTOP|
