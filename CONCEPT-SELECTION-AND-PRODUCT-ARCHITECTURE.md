@@ -2,3 +2,7 @@
 
 OBJECTIVES|WEIGHTAGE|
 |----------|----------|
+ENTERTAINMENT|10|
+ACCESSIBILITY|8|
+
+COST|4|
