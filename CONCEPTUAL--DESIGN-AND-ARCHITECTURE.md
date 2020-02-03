@@ -1,6 +1,6 @@
 ![https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/tree1.jpg](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/tree1.jpg)
 
-MORPHOLOGICAL CHART
+## MORPHOLOGICAL CHART
 
 SLNO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 ---------|-----------|-------|-------|------|------|
@@ -9,6 +9,8 @@ SLNO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 3|SENSING OF TOKENS|SENSOR|BAR CODE SCANNER|EXACT DIMENSIONS AND WEIGHT|MAGNETIC FIELD|
 4|ROTATING MECHANISM|DC MOTOR|STEPPER MOTOR|LINEAR MOTORS|SERVO MOTORS|
 5|
+
+## Design 1
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-03%20at%2023.29.33.jpeg)
 
