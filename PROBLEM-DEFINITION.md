@@ -26,7 +26,7 @@ Sl.no|Observation from surveys|Requirements|
 3|Materials to be used|Materials used to build must be light weight|
 4|Duration|It should run for a minimum of 4 hours|
 
-1.3 Identifying  Client Objectives
+## 1.3 Identifying  Client Objectives
 
 Step 1:Prepare a list of design objective
 
@@ -36,29 +36,29 @@ Sl.No|Objectives|
 2|It should be portable|
 3|It must be a game which can be played by all the age groups|
 
-1.4 Identify constraints
+## 1.4 Identify constraints
 
 Step 1:Prepare a list of design
 
 Sl.No|Constraints|
 ------|-------|
-1|the machine should be made within 3 months|
-2|the budget should not exceed 3000|
-3|the dimensions of the machine should exactly be 1m * 1m * 0.03m|
-4| the machine should not weigh more than 1.5 kg|
+1|The machine should be made within 3 months|
+2|The budget should not exceed 3000|
+3|The dimensions of the machine should exactly be 1m * 1m * 0.03m|
+4|The machine should not weigh more than 1.5 kg|
 
 
-1.5 Establish functions
+## 1.5 Establish functions
 
 Step 1:Prepare the list of design functions
 
 Sl.No|Functions|
 --------|-------|
 1|Display instructions|
-2|play Music while the wheel is rotating|
+2|Play Music while the wheel is rotating|
 3|Insertion of token|
-4|dispensing gifts|
-5|storage of the tokens|
-6|storage of the gifts|
-7|sensing the token|
-8|blinking of lights|
+4|Dispensing gifts|
+5|Storage of the tokens|
+6|Storage of the gifts|
+7|Sensing the token|
+8|Blinking of lights|
