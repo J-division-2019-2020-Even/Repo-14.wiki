@@ -16,7 +16,7 @@ Sl.no|Question|Answer|OFC|
 11|How do you want the user to access the game|by inserting the coin or the token|F|
 12|Do you want the storage of the tokens|yes|F|
 13|In what way you want to give the prize to the winners|by giving the chocolates|F| 
-## O-Objective F-Function C-Constraint    
+# O-Objective F-Function C-Constraint    
 
 ## 1.2 Basic survey and requirements
 Sl.no|Observation from surveys|Requirements|
