@@ -1,5 +1,7 @@
 #  PROBLEM DEFINITION
+The gaming machine should 
 Need statement - prepare a gaming machine for the mall
+
 ## 1.1 Question and Answer
 Sl.no|Question|Answer|OFC|
 ----|------------------------------------|----------------------------------------|----------------|
