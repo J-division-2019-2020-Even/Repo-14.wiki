@@ -1,5 +1,5 @@
 #  PROBLEM DEFINITION
-The gaming machine should 
+Design the gaming machine such that it can be accessed by all the age groups and it should look attractive.It should accept tokens or coins. It should be easily portable.Client can easily access the tokens and gifts and the winner should get the gifts and there should be music played when the game begins.The dimensions of the machine should be 1m*1m*0.03m. It shouldn't weigh more than 1 kg.It should atleast run for 3 hours. 
 Need statement - prepare a gaming machine for the mall
 
 ## 1.1 Question and Answer
@@ -9,7 +9,7 @@ Sl.no|Question|Answer|OFC|
 2|What is your budget?|Rs 3000|C|
 3|Do you want the spin to be automatic or manual?|It should be semiautomatic.|O|
 4|What should be the size of your machine?|Dimension:1m*1m*0.03m|C|
-5|How much should your machine weigh?|1.5 kg|C|
+5|How much should your machine weigh?|1kg|C|
 6|How do you want to display the winner?| Through LED settings|F|
 7|For how much time your machine should run?|For at least 3 hours|C|
 8|Do you want any entertainment in the gaming machine?|yes It should have music|F|
@@ -47,7 +47,7 @@ Sl.No|Constraints|
 1|The machine should be made within 3 months|
 2|The budget should not exceed 3000|
 3|The dimensions of the machine should exactly be 1m * 1m * 0.03m|
-4|The machine should not weigh more than 1.5 kg|
+4|The machine should not weigh more than 1 kg|
 
 
 ## 1.5 Establish functions
