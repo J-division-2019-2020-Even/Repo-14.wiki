@@ -33,25 +33,25 @@ The Best concept selected is Design idea 2.
 
 DESIGN IDEA NO:|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-----|-----------|------|-------------------------------------------------|
-1|Entertainment|10 | |
-| |Accessibility|-8 |   |
-| |Safety|6| |
-| |Portability|-5| |
-| |Cost|-4| |
-2|Entertainment|+20| |
-| |Accessibility|8|   |
-| |Safety|12| |
-| |Portability|5| |
-| |Cost|+8| |
+1|Entertainment|10 |Since this model is using large speakers,it will be fun.|
+| |Accessibility|-8 |Old people will find problem using this machine since the buttons are down and they will have to bend.   |
+| |Safety|6|Since the surface is smooth, even the disc moves.there is a stability in the machine. |
+| |Portability|-5|since there are no wheels,it becomes difficult to move the machine.|
+| |Cost|-4|Since there is use of big speakers, it becomes expensive.|
+2|Entertainment|+20|Since there are more partitions in the disc,the probability of winning is more and hence it will be more entertaining. |
+| |Accessibility|8|It is easily accessible to all age groups.|
+| |Safety|12|Since the surface is smooth, even the disc moves.there is a stability in the machine. |
+| |Portability|5|Since it has wheel lock,it is easily movable and stable. |
+| |Cost|+8|Since it contains everything in one box,it is cheap. |
 3|Entertainment|DATUM| |
 | |Accessibility|DATUM|   |
 | |Safety|DATUM| |
 | |Portability|DATUM| |
 | |Cost|DATUM| |
-4|Entertainment|10| |
-| |Accessibility|-8|   |
-| |Safety|6| |
-| |Portability|-10| |
-| |Cost|-4| |
+4|Entertainment|10|Since this model is using bigger disc,visibility of winner is clear.|
+| |Accessibility|-8|Old people will find problem using this machine since the buttons are down and they will have to bend.  |
+| |Safety|6|Since the surface is smooth, even the disc moves.there is a stability in the machine. |
+| |Portability|-10|since there are no wheels,it becomes difficult to move the machine. |
+| |Cost|-4|Since there is use of big speakers, it becomes expensive. |
 
 
