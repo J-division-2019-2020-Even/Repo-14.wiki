@@ -18,14 +18,14 @@ COST|4|
 
 OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |---------|----------|------------|-------------|--------------|-------------|
-Entertainment|10|
-Accessibility|8|
-Safety|6|
-Portability|5|
-Cost|4|
-+Score|  |
--Score|  |
-Total|    |
+Entertainment|10|+|++|DATUM|+|
+Accessibility|8|-|+|DATUM|-|
+Safety|6|+|++|DATUM|+|
+Portability|5|-|+|DATUM|--|
+Cost|4|-|++|DATUM|-|
++Score|  |+16|+53|0|+16|
+-Score|  |-13|0|0|-22|
+Total|    |+3|+53|0|-6|
 
 The Best concept selected is Design idea  .
 
