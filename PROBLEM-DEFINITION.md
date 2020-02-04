@@ -5,7 +5,7 @@ Sl.no|Question|Answer|OFC|
 ----|------------------------------------|----------------------------------------|----------------|
 1|Within how many months do you need the product|within three months|C|
 2|What is your budget?|Rs 3000|C|
-3|Do you want the spin to be automatic or manual?|It should be automatic.|O|
+3|Do you want the spin to be automatic or manual?|It should be semiautomatic.|O|
 4|What should be the size of your machine?|Dimension:1m*1m*0.03m|C|
 5|How much should your machine weigh?|1.5 kg|C|
 6|How do you want to display the winner?| Through LED settings|F|
@@ -32,7 +32,7 @@ Step 1:Prepare a list of design objective
 
 Sl.No|Objectives|
 ------|-------|
-1|It should be automatic|
+1|It should be semiautomatic|
 2|It should be portable|
 3|It must be a game which can be played by all the age groups|
 
