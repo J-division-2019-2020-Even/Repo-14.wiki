@@ -21,3 +21,8 @@ SLNO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-04%20at%2007.07.17%20(2).jpeg)
 
+### Design 3
+
+![](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-04%20at%2007.08.17.jpeg)
+ 
+### Design 4
