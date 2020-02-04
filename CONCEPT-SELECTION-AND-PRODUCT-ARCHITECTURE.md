@@ -24,10 +24,10 @@ Safety|6|+|++|DATUM|+|
 Portability|5|-|+|DATUM|--|
 Cost|4|-|++|DATUM|-|
 +Score|  |+16|+53|0|+16|
--Score|  |-13|0|0|-22|
-Total|    |+3|+53|0|-6|
+-Score|  |-17|0|0|-22|
+Total|    |-1|+53|0|-6|
 
-The Best concept selected is Design idea  .
+The Best concept selected is Design idea 2.
 
 ## 3.JUSTIFICATIONS
 
