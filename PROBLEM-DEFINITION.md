@@ -17,7 +17,7 @@ Sl.no|Question|Answer|OFC|
 10|Who all do you want to use this machine?|All|O|
 11|How do you want the user to access the game|by inserting the coin or the token|F|
 12|Do you want the storage of the tokens|yes|F|
-13|In what way you want to give the prize to the winners|by giving the chocolates|F| 
+
 ### O-Objective F-Function C-Constraint    
 
 ## 1.2 Basic survey and requirements
@@ -59,8 +59,6 @@ Sl.No|Functions|
 1|Display instructions|
 2|Play Music while the wheel is rotating|
 3|Insertion of token|
-4|Dispensing gifts|
-5|Storage of the tokens|
-6|Storage of the gifts|
-7|Sensing the token|
-8|Blinking of lights|
+4|Storage of the tokens|
+5|Sensing the token|
+6|Blinking of lights|
