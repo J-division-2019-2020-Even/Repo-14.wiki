@@ -1,5 +1,5 @@
 #  PROBLEM DEFINITION
-Design the gaming machine such that it can be accessed by all the age groups and it should look attractive.It should accept tokens or coins. It should be easily portable.Client can easily access the tokens and gifts and the winner should get the gifts and there should be music played when the game begins.The dimensions of the machine should be 1m*1m*0.03m. It shouldn't weigh more than 1 kg.It should atleast run for 3 hours. 
+Design the gaming machine such that it can be accessed by all the age groups and it should look attractive. It should be easily portable.There should be music played when the game begins.The dimensions of the machine should be 1m*1m*0.03m. It shouldn't weigh more than 1 kg.It should atleast run for 3 hours. 
 Need statement - prepare a gaming machine for the mall
 
 ## 1.1 Question and Answer
