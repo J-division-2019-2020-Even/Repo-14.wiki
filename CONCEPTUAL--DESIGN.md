@@ -8,7 +8,7 @@
 
 Subsystems identified
 *entertainment
-*movement\t
+*movement"/n"
 *matching
 *indication
 
