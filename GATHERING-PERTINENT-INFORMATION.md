@@ -1,15 +1,15 @@
 # GATHERING PERTINENT INFORMATION
 SPIN THE WHEEL:
 
-The game is nothing but spin the wheel which consists of a  rectangular board in which there is a circular wheel that keeps rotating with the help of a motor. the front portion of the wheel has the letters A to Z and the back portion has numbers 1 to 26 .during the rotation of the wheel, if A matches with 1 likewise when B matches with 2 and so-on then it's a win or else it's a lose. rotating motor is controlled through buttons and when there is a win or a lose it will be displayed on the "LED" screen and the speaker plays a specific sound whenever there is a win or a loss, which is continued by light bulbs. the game starts when we insert a token, for one token two chances will be given to the player and the players can test their luck.....  
+The game is spin the wheel which consists of a rectangular board in which there is a circular disc that keeps rotating with the help of a DC motor.The disc is divided into four parts and each part is colored red,green,blue and white with numbers 1,2,3,and 4 on it respectively.The user has to enter a number from 1 to 4 from the keyboard as an input.Then the user will rotate the wheel.Rotating of the motor of the wheel is controlled by buttons.When the disc stops rotating,the pointer mounted with color sensor,which is run on servo motor points to the number and the sensor detects the color.If the number entered by the user and the number detected are same then the user is declared as the winner else he/she will lose the game.The status of the game will be displayed on the LED screen.While the disc rotates, simultaneously there will be music played and blinking of lights. 
 
-sl.no|parts used|mechanism|links|
+Sl.no|Parts used|Mechanism|Links|
 ------|------------------|-------------|---------------------------------------------|
 1|DC motor|to rotate the wheel|[https://www.youtube.com/watch?v=d3niI5JsaXM](https://www.youtube.com/watch?v=d3niI5JsaXM)|
 2|Arduino channel relay module|to join the dc motor|[https://www.youtube.com/watch?v=d3niI5JsaXM](https://www.youtube.com/watch?v=d3niI5JsaXM)|
 3|Arduino mega and USB cable|to write the code|https://www.youtube.com/watch?v=d3niI5JsaXM|
 4|wires|to connect|https://www.youtube.com/watch?v=d3niI5JsaXM|
-5|speker|to play the music|[https://www.youtube.com/watch?v=MWwqIDTJSPY](https://www.youtube.com/watch?v=MWwqIDTJSPY)|
+5|speaker|to play the music|[https://www.youtube.com/watch?v=MWwqIDTJSPY](https://www.youtube.com/watch?v=MWwqIDTJSPY)|
 6|light|for the attractive|[https://www.youtube.com/watch?v=e1FVSpkw6q4](https://www.youtube.com/watch?v=e1FVSpkw6q4)|
 
 # related images and vidoes 
