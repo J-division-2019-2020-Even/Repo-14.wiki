@@ -1,2 +1,2 @@
 ### FLOW CHART
-![https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/ckt-page0001.jpg](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/ckt-page0001.jpg)
+![https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-03-02%20at%2010.18.00%20PM.jpeg](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-03-02%20at%2010.18.00%20PM.jpeg)
