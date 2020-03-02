@@ -6,6 +6,12 @@
 
 ![https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/treeee%20(1).jpg](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/treeee%20(1).jpg)
 
+Subsystems identified
+*entertainment
+*movement
+*matching
+*indication
+
 ## MORPHOLOGICAL CHART
 
 SLNO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
