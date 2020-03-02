@@ -7,10 +7,10 @@
 ![https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/treeee%20(1).jpg](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/treeee%20(1).jpg)
 
 Subsystems identified
-*entertainment
-*movement'\n'
-*matching
-*indication
+1.entertainment
+2.movement
+3.matching
+4.indication
 
 ## MORPHOLOGICAL CHART
 
