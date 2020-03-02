@@ -28,7 +28,7 @@ Cost|4|-|++|DATUM|-|
 Total|    |-1|+53|0|-6|
 
 The Best concept selected is Design idea 2.
-![](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-04%20at%2007.07.17%20(2).jpeg)
+https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-03-02%20at%2023.42.50%20(1).jpeg
 
 ## 3.JUSTIFICATIONS
 
