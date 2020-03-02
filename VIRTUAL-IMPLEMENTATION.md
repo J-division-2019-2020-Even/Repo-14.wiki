@@ -10,5 +10,6 @@
 7.|LED screen|-|30cm*15cm|1|welding,drilling|
 8.|Bluetooth Speakers|-|3cm*3cm*3cm,81.6g|2|welding|
 9.|Led lights|-|3m|1|-|
+10.|Arduino|-|Mega 2560|1|-|
 ### CIRCUIT
 ![https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-03-02%20at%2010.18.00%20PM.jpeg](https://github.com/J-division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-03-02%20at%2010.18.00%20PM.jpeg)
