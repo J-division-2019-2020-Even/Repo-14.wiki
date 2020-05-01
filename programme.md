@@ -15,6 +15,7 @@ int button_rgb=3;
 int push;
 
 char getkey()
+
 {
   char keys[4][4]
   {
@@ -23,7 +24,9 @@ char getkey()
     {'I','I','I','I'},
     {'I','I','I','I'}
   };
+
   char k='\0';
+
   for(int r=0;r<4;r++)
   {
     digitalWrite(rows[r],LOW);
@@ -35,6 +38,7 @@ char getkey()
         break;
       }
     }
+
     digitalWrite(rows[r],HIGH);
     if(k)
     {
@@ -43,6 +47,7 @@ char getkey()
   }
   return k;
 }
+
 char getkeyonce()
 {
   static char lastVal = '\0';
@@ -56,6 +61,7 @@ char getkeyonce()
   }
   return '\0';
 }
+
 void setup()
 {
  pinMode(12,INPUT);// BUTTON as INPUT
@@ -122,7 +128,8 @@ void loop()
 
   delay(100); // Wait for 1000 millisecond(s)
   }
-  else if(push==HIGH){
+  else if(push==HIGH)
+{
   analogWrite(11, 255);
   analogWrite(10, 0);
   analogWrite(9, 0);
