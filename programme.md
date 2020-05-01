@@ -1,11 +1,19 @@
 ###PROGRAMME
-[3:39 PM, 4/27/2020] Sneha bvb: byte rows[]= {11,10,9,8};
+
+byte rows[]= {11,10,9,8};
+
 byte columns[]= {7,6,5,4};
+
 int button = 0;// variable for the button
+
 int antState = 0;// variable for the anterior state of the button
+
 int buttonOff = 0;// 0 = dc motor ON, 1 = dc motor OFF
+
 int button_rgb=3;
+
 int push;
+
 char getkey()
 {
   char keys[4][4]
