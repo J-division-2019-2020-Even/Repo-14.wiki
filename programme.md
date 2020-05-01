@@ -1,4 +1,4 @@
-###PROGRAMME
+### PROGRAMME 
 
 byte rows[]= {11,10,9,8};
 
@@ -91,10 +91,12 @@ void loop()
   
   antState = button;// reads the actual value 
   
-  if(buttonOff == 1){
+  if(buttonOff == 1)
+{
     digitalWrite(2,HIGH); 
   }
-  else {
+  else
+ {
     digitalWrite(2, LOW);
   }
    push=digitalRead(button_rgb);
